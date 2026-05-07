@@ -1,0 +1,53 @@
+TherapyApi/.vs/
+TherapyApi/bin/ 
+TherapyApi/obj/ 
+TherapyApi/appsettings.Development.json
+# dependencies
+node_modules/
+
+# production
+dist/
+
+# environment files
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+
+
+# editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+```gitignore id="9m2xqa"
+# Frontend
+therapy-frontend/node_modules/
+therapy-frontend/dist/
+
+# Backend
+TherapyApi/bin/
+TherapyApi/obj/
+TherapyApi/.vs/
+
+# Secrets
+TherapyApi/appsettings.Development.json
+therapy-frontend/.env
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+```
+
+
