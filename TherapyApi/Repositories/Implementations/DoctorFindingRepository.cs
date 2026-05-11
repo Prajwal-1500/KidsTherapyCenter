@@ -40,8 +40,7 @@ namespace TherapyApi.Repositories.Implementations
         {
             return await _context.DoctorFindings
                 .Include(f => f.Appointment)
-                .Where(f =>
-                f.Appointment.PatientId == patientId)
+                .Where(f => f.Appointment != null && f.Appointment.PatientId == patientId)
                 .ToListAsync();
         }
 

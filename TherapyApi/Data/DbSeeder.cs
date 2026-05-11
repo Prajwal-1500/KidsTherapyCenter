@@ -10,18 +10,18 @@ namespace TherapyApi.Data
         {
             var userRepo = services.GetRequiredService<IUserRepository>();
 
-            var existingAdmin = await userRepo.GetByEmailAsync("harsh@therapy.com");
+            var existingAdmin = await userRepo.GetByEmailAsync("prajwal@gmail.com");
 
             if (existingAdmin == null)
             {
                 var admin = new User
                 {
-                    FirstName = "Harsh",
-                    LastName = "Singh",
-                    Email = "harsh@therapy.com",
-                    PasswordHash = BCrypt.Net.BCrypt.HashPassword("sneha@12345"),
+                    FirstName = "Prajwal",
+                    LastName = "P",
+                    Email = "prajwal@gmail.com",
+                    PasswordHash = BCrypt.Net.BCrypt.HashPassword("Prajwal@555"),
                     Role = "Admin",
-                    PhoneNumber = "8967453289"
+                    PhoneNumber = "9000000001"
                 };
 
                 await userRepo.AddUserAsync(admin);

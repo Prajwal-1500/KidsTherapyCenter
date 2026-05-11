@@ -91,7 +91,7 @@ function BookAppointment() {
                   <option value="">Select doctor</option>
                   {doctorOptions.map((d) => (
                     <option key={d.doctorId} value={d.doctorId}>
-                      {d.fullName || `${d.firstName || ''} ${d.lastName || ''}`.trim()} #{d.doctorId}
+                      {d.fullName || `${d.firstName || ''} ${d.lastName || ''}`.trim()} 
                     </option>
                   ))}
                 </Form.Select>
